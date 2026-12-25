@@ -1,0 +1,42 @@
+{
+  "version": "2.15.1-beta",
+  "version_code": 28,
+  "sha256": "2212baf646fdd0febcb58fc54d57d8b89abbd81ba02b46b2e6ca3e316c55c7a3",
+  "size": 3240378,
+  "url": "https://chat.ilyk.top/download/iLykChat-v2.15.1-beta.apk",
+  "notes": "1. 新增多 CDN 下载线路自动测速（并发 Range 64KB）、自动故障切换与 SHA-256 校验\n2. 我的 → 新增「下载线路测速」页面，实时测出 jsDelivr / GitHub 加速 / 源站延迟与吞吐\n3. 包含 v2.15.0-beta 全部升级：修复输入清空 bug、并发连发队列、发送前取消、持久化[草稿]徽标、多图并行上传与 Android 隐私相册",
+  "mirrors": [
+    {
+      "name": "jsDelivr (Fastly)",
+      "url": "https://fastly.jsdelivr.net/gh/iLyktop/iLykChat-Releases@v2.15.1-beta/iLykChat.apk"
+    },
+    {
+      "name": "jsDelivr (Gcore)",
+      "url": "https://gcore.jsdelivr.net/gh/iLyktop/iLykChat-Releases@v2.15.1-beta/iLykChat.apk"
+    },
+    {
+      "name": "jsDelivr (CF)",
+      "url": "https://testingcf.jsdelivr.net/gh/iLyktop/iLykChat-Releases@v2.15.1-beta/iLykChat.apk"
+    },
+    {
+      "name": "jsDelivr (默认)",
+      "url": "https://cdn.jsdelivr.net/gh/iLyktop/iLykChat-Releases@v2.15.1-beta/iLykChat.apk"
+    },
+    {
+      "name": "GitHub 加速 (ghfast)",
+      "url": "https://ghfast.top/https://github.com/iLyktop/iLykChat-Releases/releases/download/v2.15.1-beta/iLykChat.apk"
+    },
+    {
+      "name": "GitHub 加速 (gh-proxy)",
+      "url": "https://gh-proxy.com/https://github.com/iLyktop/iLykChat-Releases/releases/download/v2.15.1-beta/iLykChat.apk"
+    },
+    {
+      "name": "GitHub 直连",
+      "url": "https://github.com/iLyktop/iLykChat-Releases/releases/download/v2.15.1-beta/iLykChat.apk"
+    },
+    {
+      "name": "源站保底 (Serv00)",
+      "url": "https://chat.ilyk.top/download/iLykChat-v2.15.1-beta.apk"
+    }
+  ]
+}

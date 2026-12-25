@@ -1,0 +1,42 @@
+{
+  "version": "2.15.1",
+  "version_code": 29,
+  "sha256": "88a66c1b93468bc1fffe81c29d1e872fc5f5efad591b52d88e3223d52ed2810b",
+  "size": 3240374,
+  "url": "https://chat.ilyk.top/download/latest.apk",
+  "notes": "1. 新增图片分片流式上传实时进度条（气泡内 + 零系统权限可拖动/可折叠的应用内上传悬浮窗），支持随时取消上传\n2. 新增 ChatNetworkImage 加载占位符、实时进度条与失败点击重试，彻底告别聊天气泡/朋友圈/AI 识图未加载时白屏\n3. 正式启用多 CDN 下载线路自动测速优选（jsDelivr Fastly / Gcore / CF / 默认、GitHub 代理与直连、Serv00 保底）、断流自动切换与 SHA-256 校验（我的 → 下载线路测速）\n4. 完整包含消息优化：修复上一条发出去清空新输入 bug、并发 FIFO 连发队列、发送前取消、持久化红字 [草稿] 徽标、多图并行上传及 Android 隐私相册",
+  "mirrors": [
+    {
+      "name": "jsDelivr (Fastly)",
+      "url": "https://fastly.jsdelivr.net/gh/iLyktop/iLykChat-Releases@v2.15.1/iLykChat.apk"
+    },
+    {
+      "name": "jsDelivr (Gcore)",
+      "url": "https://gcore.jsdelivr.net/gh/iLyktop/iLykChat-Releases@v2.15.1/iLykChat.apk"
+    },
+    {
+      "name": "jsDelivr (CF)",
+      "url": "https://testingcf.jsdelivr.net/gh/iLyktop/iLykChat-Releases@v2.15.1/iLykChat.apk"
+    },
+    {
+      "name": "jsDelivr (默认)",
+      "url": "https://cdn.jsdelivr.net/gh/iLyktop/iLykChat-Releases@v2.15.1/iLykChat.apk"
+    },
+    {
+      "name": "GitHub 加速 (gh-proxy)",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/iLyktop/iLykChat-Releases/v2.15.1/iLykChat.apk"
+    },
+    {
+      "name": "GitHub 加速 (ghfast)",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/iLyktop/iLykChat-Releases/v2.15.1/iLykChat.apk"
+    },
+    {
+      "name": "GitHub 直连",
+      "url": "https://raw.githubusercontent.com/iLyktop/iLykChat-Releases/v2.15.1/iLykChat.apk"
+    },
+    {
+      "name": "源站保底 (Serv00)",
+      "url": "https://chat.ilyk.top/download/latest.apk"
+    }
+  ]
+}

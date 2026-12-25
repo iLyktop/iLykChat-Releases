@@ -23,16 +23,16 @@
       "url": "https://cdn.jsdelivr.net/gh/iLyktop/iLykChat-Releases@v2.15.1-beta/iLykChat.apk"
     },
     {
-      "name": "GitHub 加速 (ghfast)",
-      "url": "https://ghfast.top/https://github.com/iLyktop/iLykChat-Releases/releases/download/v2.15.1-beta/iLykChat.apk"
+      "name": "GitHub 加速 (gh-proxy)",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/iLyktop/iLykChat-Releases/v2.15.1-beta/iLykChat.apk"
     },
     {
-      "name": "GitHub 加速 (gh-proxy)",
-      "url": "https://gh-proxy.com/https://github.com/iLyktop/iLykChat-Releases/releases/download/v2.15.1-beta/iLykChat.apk"
+      "name": "GitHub 加速 (ghfast)",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/iLyktop/iLykChat-Releases/v2.15.1-beta/iLykChat.apk"
     },
     {
       "name": "GitHub 直连",
-      "url": "https://github.com/iLyktop/iLykChat-Releases/releases/download/v2.15.1-beta/iLykChat.apk"
+      "url": "https://raw.githubusercontent.com/iLyktop/iLykChat-Releases/v2.15.1-beta/iLykChat.apk"
     },
     {
       "name": "源站保底 (Serv00)",
